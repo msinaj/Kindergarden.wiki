@@ -13,6 +13,7 @@ Work Completed:
 - Has worked with Object Diagram.
 - Has designed Components diagram.
 - Worked closely with other members of the team.
+- Worked together with Iselda for the Database.
 
 Arsena Maldi
 Work Completed:
@@ -23,6 +24,7 @@ Work Completed:
 -  Has designed Class Diagrams.
 -  Has written the instructions in the Installation Manual of the application.
 - Worked closely with other members of the team.
+- Worked with Megi for web design, css.
 
 Iselda Hasmujaj
 Work Completed:
@@ -34,6 +36,7 @@ Work Completed:
 -  Has designed Deployment Diagram.
 - Has prepared the Requirements Confirmation / Stockholders sing-off 
 - Worked closely with other members of the team.
+- Worked together with Anxhela for the Database.
 
 
 Megi Alimucaj
@@ -45,6 +48,8 @@ Work Completed:
 -  Has registered the meeting reports.
 -  Has designed the ERD diagram.
 - Worked closely with other members of the team.
+- Worked with Arsena for web design, css.
+
 
 Malbora Sianj
 Work Completed:
@@ -59,4 +64,3 @@ Work Completed:
 - Designed the Sketches of the system (consulted with the CEO and other members of the team).
 - Have designed the individual use case diagrams.
 - I have been working through the most part of code.
-- Designed the database (collaboration with Iselda Hasmujaj).
